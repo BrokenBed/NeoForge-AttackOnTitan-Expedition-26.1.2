@@ -9,5 +9,11 @@
   "expedition.configuration.items": "Item List",
   "expedition.configuration.logDirtBlock": "Log Dirt Block",
   "expedition.configuration.magicNumberIntroduction": "Magic Number Text",
-  "expedition.configuration.magicNumber": "Magic Number"
+  "expedition.configuration.magicNumber": "Magic Number",
+  "creativemodetab.expedition.items": "Attack On Titan: Expedition",
+  "tooltip.expedition.durability": "Durability: %s%s%s",
+  "item.expedition.blade_handle.empty": "Blade Handle (Empty)",
+  "item.expedition.blade_handle": "Blade Handle",
+  "item.expedition.default_blade": "Default Blade"
+
 }

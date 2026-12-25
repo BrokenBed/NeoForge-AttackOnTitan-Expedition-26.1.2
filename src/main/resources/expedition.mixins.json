@@ -2,7 +2,11 @@
   "required": true,
   "package": "net.kay.expedition.mixin",
   "compatibilityLevel": "JAVA_25",
-  "mixins": [],
+  "mixins": [
+  ],
+  "client": [
+    "client.InventoryMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   },

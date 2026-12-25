@@ -1,5 +1,6 @@
 package net.kay.expedition;
 
+import net.kay.expedition.keymapping.ModKeyMappings;
 import net.minecraft.client.Minecraft;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -17,6 +18,8 @@ public class AttackOnTitanExpeditionClient {
     public AttackOnTitanExpeditionClient(ModContainer container) {
 
         container.registerExtensionPoint(IConfigScreenFactory.class, ConfigurationScreen::new);
+
+        ModKeyMappings.register();
 
     }
 
